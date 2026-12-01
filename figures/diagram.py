@@ -1,0 +1,8 @@
+title='Repeated firings increase the amplitude'
+subtitle='Two noncommuting Coxeter generators'
+formula='Alternating i, j at d = 2'
+alt='The green curve follows coordinate i and the orange curve follows j. Height is signed logarithmic magnitude. Firing flips the sign at the fired label and sends a larger contribution to its neighbor.'
+notes=['The green curve follows coordinate i and the', 'orange curve follows j. Height is signed', 'logarithmic magnitude. Firing flips the sign at', 'the fired label and sends a larger contribution', 'to its neighbor.']
+lines=[('axis', [(-1.35, 0, 0), (1.35, 0, 0)]), ('curve', [(-1.2, -0.2, 0.14440566261665527), (-0.6, -0.2, -0.14440566261665527), (0.0, -0.2, 0.6241108903237481), (0.6, -0.2, -0.6241108903237481), (1.2, -0.2, 1.1632283976628541)]), ('tangent', [(-1.2, 0.24, 0.14440566261665527), (-0.6, 0.24, 0.3732832227558448), (0.0, 0.24, -0.3732832227558448), (0.6, 0.24, 0.8909721081283449), (1.2, 0.24, -0.8909721081283449)])]
+dots=[('curve', (-1.2, -0.2, 0.14440566261665527)), ('curve', (-0.6, -0.2, -0.14440566261665527)), ('curve', (0.0, -0.2, 0.6241108903237481)), ('curve', (0.6, -0.2, -0.6241108903237481)), ('curve', (1.2, -0.2, 1.1632283976628541)), ('focus', (-1.2, 0.24, 0.14440566261665527)), ('focus', (-0.6, 0.24, 0.3732832227558448)), ('focus', (0.0, 0.24, -0.3732832227558448)), ('focus', (0.6, 0.24, 0.8909721081283449)), ('focus', (1.2, 0.24, -0.8909721081283449))]
+labels=[('i: 265', (1.2, -0.2, 1.1632283976628541), 7, -11), ('j: −71', (1.2, 0.24, -0.8909721081283449), 7, 5), ('start', (-1.2, -0.2, 0.14440566261665527), -24, -19), ('first fire', (-0.6, -0.2, -0.14440566261665527), -15, 6)]

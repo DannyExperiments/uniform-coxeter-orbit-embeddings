@@ -1,0 +1,1 @@
+48,430 exact word tests; 286,026 firing steps

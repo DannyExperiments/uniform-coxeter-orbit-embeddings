@@ -1,0 +1,2 @@
+'CoxeterOrbit.restoresNeighbor' depends on axioms: [propext, Quot.sound]
+'CoxeterOrbit.repeatedLabel' depends on axioms: [propext, Quot.sound]

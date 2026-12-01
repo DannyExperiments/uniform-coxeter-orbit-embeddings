@@ -1,0 +1,60 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\DeclareFontShape{OT1}{cmr}{bx}{n}{<5><6><7><8><9><10><10.95><12><14.4><17.28><20.74><24.88> cmbx10}{}
+\DeclareFontShape{OML}{cmm}{m}{it}{<5><6><7><8> cmmi8 <9> cmmi9 <10><10.95><12><14.4><17.28><20.74><24.88> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<5><6><7><8> cmsy8 <9> cmsy9 <10><10.95><12><14.4><17.28><20.74><24.88> cmsy10}{}
+\newtheorem{theorem}{Theorem}
+\raggedbottom
+\title{Uniform right-angled Coxeter orbit embeddings}
+\date{1 December 2026}
+\begin{document}
+\begin{abstract}For each d>1, the uniform Tits--Vinberg representation of a right-angled Coxeter group has a quasi-isometric orbit map into the general linear symmetric space. A sign invariant in the reflection rule gives exponential operator-norm growth in reduced word length. The same estimate rules out nontrivial unipotents and gives undistorted integral embeddings of virtually compact special groups.\end{abstract}
+\maketitle
+\section{Uniform reflections}
+Let \(W\) be a right-angled Coxeter group on a finite set \(S=\{1,\dots,n\}\) of involutions, with the defining commutations prescribed by a graph, and write \(i\sim j\) for noncommutation. For \(d>1\), let \(M_d\) have diagonal \(1\), entry \(-d\) at a noncommuting pair, and \(0\) at a distinct commuting pair. The uniform Tits--Vinberg representation is
+\[
+ \sigma_d(s_i)x=x-2(e_i^\top M_d x)e_i .
+\]
+Douba \cite[Question 4.0.2, p.~62]{source} asks whether its orbit map to the symmetric space of \(\mathrm{GL}_n(\mathbb R)\) is a quasi-isometric embedding for each \(d>1\).
+
+\begin{theorem}
+For every \(d>1\) the orbit map of \(\sigma_d\) is a quasi-isometric embedding. The conclusion holds for any finite defining graph and without a nondegeneracy assumption on \(M_d\).
+\end{theorem}
+
+\section{Quantitative growth along reduced words}
+Assume \(n\ge1\), since the group on an empty generating set is trivial. Start at \(x=(1,\dots,1)\) and apply the transposed reflections in the order of a reduced word \(w=s_{i_1}\cdots s_{i_m}\); the resulting vector is \(\sigma_d(w)^\top x\). Firing a label \(i\) replaces \(x_i=a\) by \(-a\), adds \(2da\) to \(x_j\) when \(j\sim i\), and preserves the other coordinates.
+
+The right-angled word normal form says that the possible last labels of a reduced prefix are pairwise commuting. A reduced extension by \(i\) requires that \(i\) was not among them. The new set consists of \(i\) together with the old last labels commuting with \(i\). Indeed, a repeated label can cancel exactly when all letters between its copies commute with it, and reduced words are related by commuting swaps.
+
+We prove that the negative coordinates are exactly the possible last labels, and that if \(x_j<0\) and \(i\sim j\), then \(x_i\ge |x_j|\). These assertions hold before the first firing. At a reduced extension \(i\), its current amplitude \(a=x_i\) is positive. A previously negative neighbor has magnitude at most \(a\), hence becomes positive and at least \((2d-1)a\) after the firing. Every positive neighbor becomes greater than \(2da\). Thus the new negative set has the required form, and the new negative coordinate \(i\) is bounded in magnitude by its neighbors. For any surviving negative coordinate, its neighbors were positive and none decreased. This proves the invariants. Every coordinate magnitude is nondecreasing along the sequence, because whenever a negative neighbor changes sign its new amplitude is at least \((2d-1)a\ge a\).
+
+Set \(c=2d-1>1\). Between consecutive occurrences of a label \(i\) there must be a noncommuting label. Let \(j\) be the first one fired after the earlier occurrence of \(i\), of amplitude \(a\). Just after that occurrence, \(x_j\ge ca\). The coordinate \(x_i\) remains \(-a\) until \(j\) is fired, and \(x_j\) stays at least \(ca\) until then. That firing changes \(x_i\) to at least \(-a+2dca\ge ca\). Later firings only add positive amounts until the next firing of \(i\), at which its amplitude is at least \(ca\). An initial occurrence has amplitude at least \(1\), so some coordinate has final magnitude at least \(c^{\lceil m/n\rceil-1}\). Consequently
+\[
+ \|\sigma_d(w)\|_2\ \ge\ n^{-1/2}(2d-1)^{\lceil m/n\rceil-1}
+ \qquad(m\ge1).
+\]
+A nonempty reduced word also has a negative final coordinate, which the identity lacks. This directly certifies injectivity.
+
+For the standard invariant metric on \(\mathrm{GL}_n(\mathbb R)/\mathrm O(n)\), displacement from the identity coset is the norm of the vector of logarithms of the singular values, up to normalization. It therefore bounds a positive multiple of \(\log\|\sigma_d(w)\|_2\) from below. The displayed estimate gives linear word growth up to an additive constant. The upper bound follows from the maximum generator displacement. Invariant Riemannian metrics are bilipschitz by equivalence of norms at the identity coset, and base point change alters displacement by a bounded amount. Applying the same bounds to \(w^{-1}v\) gives the two-point conclusion.
+
+\section{Two consequences}
+For Douba's Question 4.0.1, a nonidentity unipotent matrix \(U\) has infinite order in characteristic zero and \(\|U^k\|_2\) grows at most polynomially by the binomial expansion. The finite-rank right-angled Coxeter group acts geometrically on its proper CAT(0) Davis complex, and its infinite-order cyclic subgroups are undistorted, as also noted on p.~62 of \cite{source}. The exponential lower bound precludes \(U=\sigma_d(w)\) for any \(w\).
+
+For Question 4.0.3 use \(d=2\), when the representation is integral. In any finite word generating set of \(\mathrm{GL}_n(\mathbb Z)\), log norm is at most a constant times word length, by submultiplicativity. Thus \(\sigma_2\) embeds \(W\) undistortedly. A compact special group embeds undistortedly in a right-angled Artin group via the convex lift of the local isometry from its compact special complex, as described in \cite[pp.~62--63]{source}. The latter embeds with finite index in a right-angled Coxeter group by Davis and Januszkiewicz \cite{davis}.
+
+For a finite-index, possibly nonnormal compact special subgroup \(H\le G\), induce its integral representation \(\rho\) to a direct sum with one block per left coset of \(H\) in \(G\). Choosing the identity representative of \(H\), the induced action of \(h\in H\) preserves that block and there acts by \(\rho(h)\). The induced representation is faithful since an element in its kernel fixes the \(H\)-coset and hence lies in \(H\). On \(H\) the distinguished block gives the same lower bound on log norm. Word lengths in \(G\) and \(H\) are comparable on \(H\), and every \(g\) is within bounded word distance of \(H\). The finitely many representative matrices then also bound the loss of log norm by a constant. Thus \(G\) embeds undistortedly in an integral general linear group.
+
+\paragraph{Prior work.}
+Douba already describes the hyperbolic case and the two companion implications. The convex-cocompactness theorem of Danciger et al.\ \cite[Theorem 1.8]{dglm} assumes the absence of commuting disjoint infinite standard subgroups. General right-angled Coxeter groups can contain \(D_\infty\times D_\infty\) as a standard subgroup. The contribution here is the uniform quantitative bound on repeated firings in every reduced word.
+
+\section*{Verification and disclosure}
+The mathematical argument and prior work were reviewed internally with AI assistance.
+The accompanying Lean source verifies two integer firing inequalities for restoring a negative neighboring coordinate and growing a repeated firing amplitude.
+The finite replay is diagnostic. This manuscript has not undergone peer review.
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}
